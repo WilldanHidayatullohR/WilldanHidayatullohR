@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm W</h1>
+<h1 align="center">Hi 👋, I'm Will</h1>
 <h3 align="center">Informatics Graduate | Data & Technology Enthusiast</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=willdanhidayatullohr&label=Profile%20views&color=0e75b6&style=flat" alt="willdanhidayatullohr" /> </p>
